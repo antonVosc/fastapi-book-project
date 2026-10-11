@@ -1,5 +1,3 @@
-from datetime import datetime
-
 from sqlmodel import desc, select
 from sqlmodel.ext.asyncio.session import AsyncSession
 
